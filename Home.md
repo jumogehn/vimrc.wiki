@@ -17,3 +17,11 @@ cscope
 
 https://code.google.com/archive/p/cscope-win32/downloads
 
+curl
+
+https://curl.haxx.se/download.html
+
+
+- %HOME% has to be defined
+- PATH to ctags, curl have to be defined
+- cscope, sort, sym-link to mkcscope.bat have to be copied under ctags
