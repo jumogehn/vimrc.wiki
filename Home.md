@@ -24,4 +24,4 @@ https://curl.haxx.se/download.html
 
 - %HOME% has to be defined
 - PATH to ctags, curl have to be defined
-- cscope, sort, sym-link to mkcscope.bat have to be copied under ctags
+- cscope, sort, sym-link to mkcscope.bat mkctags.bat have to be copied under ctags
