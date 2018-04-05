@@ -21,7 +21,9 @@ curl
 
 https://curl.haxx.se/download.html
 
-
 - %HOME% has to be defined
 - PATH to ctags, curl have to be defined
-- cscope, sort, sym-link to mkcscope.bat mkctags.bat have to be copied under ctags
+- cscope, sort, sym-link to mkcscope.bat, sym-link to mkctags.bat have to be copied under any PATH (just put them together with ctags)
+- sym-link to .vimrc, sym-link to .llvm.vimrc have to be created under %HOME%
+
+sym-links can be created with 'mklink' command in the cmd(command prompt) as an administrator
