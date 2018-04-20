@@ -1,3 +1,4 @@
+
 Welcome to the vimrc wiki!
 
 https://github.com/VundleVim/Vundle.vim
@@ -27,3 +28,7 @@ https://curl.haxx.se/download.html
 - sym-link to .vimrc, sym-link to .llvm.vimrc have to be created under %HOME%
 
 sym-links can be created with 'mklink' command in the cmd(command prompt) as an administrator
+
+
+Personal memo :
+https://stackoverflow.com/questions/3713765/viewing-all-git-diffs-with-vimdiff
