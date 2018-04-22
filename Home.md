@@ -33,5 +33,6 @@ sym-links can be created with 'mklink' command in the cmd(command prompt) as an 
 Personal memo :
 https://stackoverflow.com/questions/3713765/viewing-all-git-diffs-with-vimdiff
 
-Personal memo :
 http://seungigi.blogspot.kr/2012/02/vimdiff.html
+
+https://stackoverflow.com/questions/5288875/how-to-expand-collapse-a-diff-sections-in-vimdiff/5292629#5292629
