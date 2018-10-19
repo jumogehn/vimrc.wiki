@@ -40,6 +40,6 @@ https://stackoverflow.com/questions/5288875/how-to-expand-collapse-a-diff-sectio
 
 vi.bat & vim.bat
 
-`@echo off`
-`start C:\"Program Files (x86)"\Vim\vim80\vim.exe`
+> @echo off
+> start C:\"Program Files (x86)"\Vim\vim80\vim.exe
 
