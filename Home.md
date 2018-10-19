@@ -38,7 +38,8 @@ http://seungigi.blogspot.kr/2012/02/vimdiff.html
 https://stackoverflow.com/questions/5288875/how-to-expand-collapse-a-diff-sections-in-vimdiff/5292629#5292629
 
 
-=== vi.bat & vim.bat ===
+vi.bat & vim.bat
+
 `@echo off`
 `start C:\"Program Files (x86)"\Vim\vim80\vim.exe`
 
