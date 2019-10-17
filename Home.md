@@ -44,3 +44,6 @@ vi.bat & vim.bat
 > 
 > start C:\\"Program Files (x86)"\Vim\vim81\vim.exe
 
+
+git bash setting tip:
+https://medium.com/@violetboralee/windows-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-git-bash-%EC%84%A4%EC%A0%95-ac50acb34c46
