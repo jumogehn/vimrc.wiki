@@ -10,12 +10,12 @@ https://kldp.org/node/125263
 
 For Windows
 
-# install [gvim](https://www.vim.org/download.php)
-# install [7zip](https://www.7-zip.org)
-# set an environement variable %HOME% to C:\Users\{your windows user directory}
-# git clone [this project](https://github.com/jeonghum/vimrc)
-# openup vimrc and run install.bat
-# run gvim and :PluginInstall
+#install [gvim](https://www.vim.org/download.php)
+#install [7zip](https://www.7-zip.org)
+#set an environement variable %HOME% to C:\Users\{your windows user directory}
+#git clone [this project](https://github.com/jeonghum/vimrc)
+#openup vimrc and run install.bat
+#run gvim and :PluginInstall
 
 ctags
 
