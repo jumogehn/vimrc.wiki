@@ -17,24 +17,8 @@ For Windows
 1. openup vimrc and run install.bat
 1. run gvim and :PluginInstall
 
-ctags
 
-https://sourceforge.net/projects/ctags/
 
-cscope
-
-https://code.google.com/archive/p/cscope-win32/downloads
-
-curl
-
-https://curl.haxx.se/download.html
-
-- %HOME% has to be defined
-- PATH to ctags, curl have to be added
-- cscope, sort, sym-link to mkcscope.bat, sym-link to mkctags.bat and sym-link to rmtags.bat have to be copied under any PATH (just put them together with ctags)
-- sym-link to .vimrc, sym-link to .llvm.vimrc have to be created under %HOME%
-
-sym-links can be created with 'mklink' command in the cmd(command prompt) as an administrator
 
 
 Personal memo :
