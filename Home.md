@@ -9,7 +9,7 @@ For Windows
 1. git clone [this project](https://github.com/jeonghum/vimrc)
 1. openup vimrc and run install.bat
 1. run gvim and :PluginInstall
-1. add %HOME%\.vim_tools at the bottom of your PATH variable
+1. add %HOME%\\.vim_tools at the bottom of your PATH variable
 
 
 Personal memo :
