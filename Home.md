@@ -15,7 +15,7 @@ For Windows
 1. install [7zip](https://www.7-zip.org)
 1. set an environement variable HOME to C:\Users\\{your windows user directory}
 1. git clone [this project](https://github.com/jeonghum/vimrc)
-1. openup vimrc and run install.bat
+1. openup \\vimrc and run install.bat
 1. run gvim and :PluginInstall
 1. add %HOME%\\.vim_tools at the bottom of your PATH variable
 
