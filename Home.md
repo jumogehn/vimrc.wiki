@@ -3,7 +3,8 @@ Welcome to the vimrc wiki!
 
 For Ubuntu/Raspbian/...
 
-1. sudo apt install vim cscope universal-ctags
+1. sudo apt install vim cscope snapd
+1. sudo snap install universal-ctags
 1. git clone https://github.com/Jeonghum/vimrc.git
 1. openup /vimrc and run install.sh
 1. run vim and :PluginInstall
