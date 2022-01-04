@@ -19,7 +19,7 @@ For Windows
 1. openup \\vimrc and run install.bat
 1. run gvim and :PluginInstall
 1. add %HOME%\\.vim_tools at the bottom of your PATH variable
-1. add C:\Program Files\Vim\vim82 at the bottom of the PATH variable of your system
+1. ~~add C:\Program Files\Vim\vim82 at the bottom of the PATH variable of your system~~
 
 
 Personal memo :
