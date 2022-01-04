@@ -16,11 +16,11 @@ For Windows
 1. install [7zip](https://www.7-zip.org)
 1. set an environement variable HOME to C:\Users\\{your windows user directory}
 1. git clone [this project](https://github.com/jeonghum/vimrc)
-1. openup \\vimrc and run install.bat
+1. openup the project - .\\vimrc and run install.bat in it
 1. run gvim and :PluginInstall
 1. add %HOME%\\.vim_tools at the bottom of your PATH variable
-1. ~~add C:\Program Files\Vim\vim82 at the bottom of the PATH variable of your system~~
 
+You are done! Don't look below.... those are not for anyone else but me
 
 Personal memo :
 https://stackoverflow.com/questions/3713765/viewing-all-git-diffs-with-vimdiff
