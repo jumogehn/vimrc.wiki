@@ -1,5 +1,5 @@
 
-Welcome to the vimrc wiki!
+Install procedure in Windows and Linux is as shown below:
 
 For Ubuntu/Raspbian/...
 
