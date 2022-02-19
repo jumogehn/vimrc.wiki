@@ -37,3 +37,30 @@ https://github.com/VundleVim/Vundle.vim
 https://vimawesome.com/
 
 https://kldp.org/node/125263
+
+I will add update below :
+
+diff --git a/mkcscope.sh b/mkcscope.sh
+index 9807dc4..0368d16 100755
+--- a/mkcscope.sh
++++ b/mkcscope.sh
+@@ -2,7 +2,7 @@
+
+ rm -rf cscope.files cscope.out
+
+-find `pwd` \( -name '*.c' -o -name '*.cpp' -o -name '*.cc' -o -name '*.h' -o -name '*.hpp' -o -name '*.java' -o -name '*.s' -o -name '*.S' -o -name '*.inc' -o -name '*.def' \) -print > cscope.files
++find `pwd` \( -name '*.c' -o -name '*.cpp' -o -name '*.cc' -o -name '*.h' -o -name '*.hpp' -o -name '*.java' -o -name '*.s' -o -name '*.S' -o -name '*.inc' -o -name '*.def' ! -type l \) -print > cscope.files
+
+ cscope -i cscope.files
+
+diff --git a/mkctags.sh b/mkctags.sh
+index f7b970d..191962d 100755
+--- a/mkctags.sh
++++ b/mkctags.sh
+@@ -2,6 +2,6 @@
+
+ rm -rf tags
+
+-ctags --langmap=C++:+.inc+.def --c++-kinds=+p --fields=+iaS --sort=foldcase -R .
++ctags --langmap=C++:+.inc+.def --c++-kinds=+p --fields=+iaS --sort=foldcase --links=no -R .
+
