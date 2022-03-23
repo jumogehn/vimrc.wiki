@@ -64,3 +64,16 @@ index f7b970d..191962d 100755
 -ctags --langmap=C++:+.inc+.def --c++-kinds=+p --fields=+iaS --sort=foldcase -R .
 +ctags --langmap=C++:+.inc+.def --c++-kinds=+p --fields=+iaS --sort=foldcase --links=no -R .
 
+
+
+--- a/mkcscope.sh
++++ b/mkcscope.sh
+@@ -2,7 +2,7 @@
+
+ rm -rf cscope.files cscope.out
+
+-find `pwd` \( -name '*.c' -o \
++find `pwd -P` \( -name '*.c' -o \
+   -name '*.cpp' -o \
+   -name '*.cc' -o \
+   -name '*.h' -o \
