@@ -7,7 +7,7 @@ For Ubuntu/Raspbian/...
 1. (sudo snap install universal-ctags)
 1. sudo apt install exuberant-ctags
 1. git clone https://github.com/Jeonghum/vimrc.git
-1. openup /vimrc and run install.sh
+1. openup /vimrc and run install.sh(/bin/bash ./install.sh or /bin/ksh ./install.sh)
 1. run vim and :PluginInstall
 1. (universal-ctags 가 라즈베리파이 우분투에서 이상동작한 경험이 있다.... 진정 universal 버전이 exubrant 버전보다 좋은 것인가...)
 
